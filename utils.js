@@ -1,5 +1,18 @@
 import { useGameEngine } from './src/Context/useGameEngine';
-import { getTile } from './src/api';
+import tiles from './src/data/tiles';
+
+const getTile = (tileType) => {
+  const tileTemplate = tiles.find((tile) => tile.tile_type === tileType);
+
+  if (!tileTemplate) {
+    throw new Error(`Unknown tile type: ${tileType}`);
+  }
+
+  return {
+    ...JSON.parse(JSON.stringify(tileTemplate)),
+    _id: `local-${tileType}`,
+  };
+};
 
 export const randomTileGenerator = async (gameTileCount) => {
   const randInt = Math.floor(Math.random() * 23 + 1);
