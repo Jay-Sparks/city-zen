@@ -1,0 +1,45 @@
+.waitingScreen {
+    align-items: center;
+    background: radial-gradient(circle at top, #70401f, #24140b 70%);
+    color: white;
+    display: flex;
+    font-family: "handMade", serif;
+    justify-content: center;
+    min-height: 100vh;
+    text-align: center;
+}
+
+.card {
+    background: rgba(35, 19, 9, 0.88);
+    border: 2px solid #c99552;
+    border-radius: 12px;
+    box-shadow: 0 12px 36px rgba(0, 0, 0, 0.45);
+    max-width: 440px;
+    padding: 2.5rem;
+}
+
+.playerCount {
+    color: #eacb94;
+    margin-top: 1.5rem;
+}
+
+.roomCode {
+    font-size: 1.25rem;
+    letter-spacing: 0.08em;
+}
+
+.startButton {
+    background: #4caf50;
+    border: 0;
+    border-radius: 8px;
+    color: white;
+    cursor: pointer;
+    font: inherit;
+    font-size: 1.2rem;
+    margin-top: 1rem;
+    padding: 0.8rem 1.8rem;
+}
+
+.startButton:hover {
+    background: #45a049;
+}
